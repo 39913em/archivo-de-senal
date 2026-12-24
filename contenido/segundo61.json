@@ -1,0 +1,52 @@
+{
+  "cuerpo": [
+    {
+      "tipo": "parrafo",
+      "texto": "El 2 de diciembre [[Spotify entregó su Wrapped|https://support.spotify.com/es/article/how-is-wrapped-calculated/]] y con él la sensación de que el año ya se había acabado, porque ahí estaban las canciones, los artistas y los minutos, todo sumado y ordenado para compartirse, aunque todavía faltaba un mes entero. La cuenta de este año va del 1 de enero al 15 de noviembre, de manera que lo que escuchaste después queda fuera del resumen de 2026, y una canción solo entra si la dejaste sonar más de 30 segundos. Es decir que la plataforma tiene su propio calendario y su propia unidad mínima de tiempo, decide desde cuándo se cuenta, hasta cuándo y cuánto tiene que durar algo para haber ocurrido, y uno lo recibe con gusto, lo sube a sus historias y da por cerrado un año que sigue corriendo."
+    },
+    {
+      "tipo": "parrafo",
+      "texto": "La plataforma tiene su propio calendario y su propia unidad mínima de tiempo."
+    },
+    {
+      "tipo": "parrafo",
+      "texto": "Sin embargo, la medianoche que vamos a esperar hoy, la que en apariencia no depende de ninguna empresa, también es una cuenta que alguien lleva y que alguien corrige. Hace exactamente diez años, el 31 de diciembre de 2016, el último minuto del año duró 61 segundos, y en la Ciudad de México eso pasó a las seis de la tarde, cuando los relojes del tiempo universal marcaron las 23:59:60. Ese [[segundo intercalar|https://en.wikipedia.org/wiki/Leap_second]] se agregaba porque el segundo se mide desde 1967 con las oscilaciones de un [[átomo de cesio|https://es.wikipedia.org/wiki/Reloj_atómico]], mientras que el día sigue dependiendo de un planeta que no gira de manera pareja, ya que se frena y se acelera, así que cada cierto tiempo había que detener un instante al reloj para que la Tierra lo alcanzara. Desde 1972 se sumaron 27 de esos segundos, y el de aquella tarde de 2016 fue el último."
+    },
+    {
+      "tipo": "parrafo",
+      "texto": "La medianoche que vamos a esperar el ultimo día de 2026 también es una cuenta que alguien lleva y que alguien corrige."
+    },
+    {
+      "tipo": "parrafo",
+      "texto": "Este 15 de octubre la [[Conferencia General de Pesas y Medidas|https://www.bipm.org/en/cgpm]] votó en Versalles para que a partir del 20 de mayo de 2027 ya no se agreguen más, pues esos saltos podían provocar fallas en redes de telefonía y sistemas eléctricos que necesitan un tiempo continuo. La diferencia entre la hora oficial y la rotación de la Tierra podrá crecer hasta una hora, cosa que tardará siglos en suceder, pero que ya quedó decidida. Cabe destacar que se trata de una medida técnica y bastante razonable, aunque lo que se resolvió con ella es que, entre seguir esperando al planeta y mantener las máquinas sin interrupciones, se van a mantener las máquinas."
+    },
+    {
+      "tipo": "parrafo",
+      "texto": "Entre seguir esperando al planeta y mantener las máquinas sin interrupciones, se van a mantener las máquinas."
+    },
+    {
+      "tipo": "parrafo",
+      "texto": "Esa noche vamos a contar diez, nueve, ocho, siguiendo un reloj que llega por internet, por satélite o por una transmisión de televisión con retraso, de modo que en la casa de al lado el año va a empezar un poco antes o un poco después. El Wrapped ya había dado el año por terminado desde noviembre y el reloj atómico lo va a terminar con una precisión que ningún cuerpo puede percibir, mientras que uno lo termina cuando puede, a veces semanas después, cuando por fin escribe bien la fecha, y a veces no lo termina, porque hay cosas de este año que van a seguir pasando en enero aunque ya no entren en la cuenta de nadie." 
+    },
+    {
+      "tipo": "parrafo",
+      "texto": "Uno lo termina cuando puede, a veces semanas después, cuando por fin escribe bien la fecha, y a veces no lo termina."
+    },
+    {
+      "tipo": "subtitulo",
+      "texto": "Referencias"
+    },
+    {
+      "tipo": "parrafo",
+      "texto": "• [[National Physical Laboratory|https://www.npl.co.uk/]] (2026). [[The future of timekeeping|https://www.npl.co.uk/news/the-future-of-timekeeping]]."
+    },
+    {
+      "tipo": "parrafo",
+      "texto": "• [[Spotify|https://www.spotify.com/]] (2026). [[Cómo se calcula Wrapped|https://support.spotify.com/es/article/how-is-wrapped-calculated/]]."
+    },
+    {
+      "tipo": "parrafo",
+      "texto": "• [[Wikipedia|https://es.wikipedia.org/]]. [[Leap second|https://en.wikipedia.org/wiki/Leap_second]]."
+    }
+  ]
+}
